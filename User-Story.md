@@ -1,11 +1,11 @@
-Your Carbon Footprint
+# Your Carbon Footprint
 Taking stock of your greenhouse gas emissions sounds intimidating, but it’s actually simpler than you might think.  Here’s how to do it in 4 simple steps.
  
-Step 1: Decide on a baseline year.  Any 12-month period of time will do, but it’s simplest to use a calendar year.  The original U.S. commitment to the Paris Agreement used 2005 as the baseline year, but any year between 2005 and the current year is acceptable. ?
+### Step 1: Decide on a baseline year.  Any 12-month period of time will do, but it’s simplest to use a calendar year.  The original U.S. commitment to the Paris Agreement used 2005 as the baseline year, but any year between 2005 and the current year is acceptable. ?
  
-[? Pop-out dialogue box] Most people will want to pick a recent year for their baseline year, particular if you don’t have access to older data, purchased a new home, added to your family, or if your life circumstances have changed significantly in recent years.  However, if you’ve already made big strides in reducing your carbon footprint, picking a baseline year further back could make it more realistic to achieve your goal.  This technique is common and acceptable practice, both in corporate greenhouse gas accounting and with larger carbon reduction commitments, such as those made by nations in Paris.
+Most people will want to pick a recent year for their baseline year, particular if you don’t have access to older data, purchased a new home, added to your family, or if your life circumstances have changed significantly in recent years.  However, if you’ve already made big strides in reducing your carbon footprint, picking a baseline year further back could make it more realistic to achieve your goal.  This technique is common and acceptable practice, both in corporate greenhouse gas accounting and with larger carbon reduction commitments, such as those made by nations in Paris.
  
-Step 2: Gather the following information. Make sure all your data below is for the same year.  We realize that some of this information may be difficult, or even impossible, to find.  Do your best to find data that is as accurate as possible, but don’t let missing information keep you from your commitment!  Educated approximations are much better than not making a commitment.
+### Step 2: Gather the following information. Make sure all your data below is for the same year.  We realize that some of this information may be difficult, or even impossible, to find.  Do your best to find data that is as accurate as possible, but don’t let missing information keep you from your commitment!  Educated approximations are much better than not making a commitment.
  
 1.	12 months of utility bills.  Be sure to include the following:
 a.	Electricity bills ?
