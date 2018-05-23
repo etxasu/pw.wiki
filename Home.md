@@ -1,1 +1,1 @@
-Welcome to the pw wiki!
+Welcome to the carbon_footprint wiki!

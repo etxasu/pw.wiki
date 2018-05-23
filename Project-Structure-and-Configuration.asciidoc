@@ -1,0 +1,37 @@
+## Directory Structure
+- config/*.json contains config options for different environments
+- docs/* contains explanatory files intended for human consumption
+- scripts/* contains various scripts needed for building/deploying
+- src/* contains all source code
+- static/* contains static assets
+- test/* contains all unit/integration tests
+- test/mocha.opts contains runtime args for mocha
+- .bablerc is the configuration file for the babel compiler
+- .eslintrc.json is the configuration file for eslint
+- .gitignore configures what files should not be tracked by git
+- gulpfile.js configures the various tasks that can be run by gulp
+- package-lock.json is a generated list of all dependencies
+- package.json is the overall project config. It is where dependencies should be declared and common commands are defined
+- webpack.config.js configures how the files are bundles with webpack
+
+## Build Process
+Gulp manages the overall build. For convenience, the `npm run run` is defined to start gulp.
+
+1. The source is linted with eslint.
+
+2. The source is compiled with babel and moved to the build/js directory.
+
+3. Webpack bundles the source together as defined in the webpack config.
+
+4. The server is started.
+
+## Testing Config
+Simply running Mocha does not work, because the code is intended to be bundled with webpack and compiled with babel.
+To work around this, pass in required modules to mocha via the test/mocha.opts file.
+
+- ignore-styles prevents errors with source files that import scss/css files
+- babel-core/register properly compiles both the test code and the source code with babel
+
+## Testing on Jenkins
+Essentially the same as normal testing, except for results are output to an xml file so they can be viewed
+within the Jenkins UI. This is done with another dependency, mocha-junit-reporter, declared by passing it to mocha as a command line arg.
